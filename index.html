@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nature's Noir - Luxury handmade chocolates, greeting card chocolates, and bespoke hampers crafted for every celebration. Delivering gourmet sweetness across India.">
+  <title>Nature's Noir - Premium Luxury Handmade Chocolates | Dark by Nature</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Luxury Loading Animation -->
+  <div class="luxury-loader" id="loader">
+    <div class="loader-content">
+      <div class="loader-emblem">
+        <img src="assets/images/logo.jpg" alt="Nature's Noir Emblem" style="max-width: 100px; height: auto;">
+      </div>
+      <div class="loader-text-wrapper">
+        <span class="loader-brand">NATURE'S NOIR</span>
+        <div class="loader-line-container">
+          <div class="loader-line"></div>
+        </div>
+        <span class="loader-tagline">DARK BY NATURE</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Premium Sticky Navigation -->
+  <header class="main-header" id="mainHeader">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Nature's Noir Home">
+        <img src="assets/images/logo.jpg" alt="Nature's Noir Logo" class="logo-img">
+      </a>
+      
+      <nav class="nav-menu" id="navMenu">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#story" class="nav-link">Our Story</a></li>
+          <li><a href="#collections" class="nav-link">Collections</a></li>
+          <li><a href="#hampers" class="nav-link">Gift Hampers</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-nav btn-accent magnetic-btn ripple-btn" id="navOrderBtn">
+          <span>Order Now</span>
+        </a>
+        <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+    <nav class="mobile-nav-menu">
+      <ul>
+        <li><a href="#home" class="mobile-link">Home</a></li>
+        <li><a href="#story" class="mobile-link">Our Story</a></li>
+        <li><a href="#collections" class="mobile-link">Collections</a></li>
+        <li><a href="#hampers" class="mobile-link">Gift Hampers</a></li>
+        <li><a href="#testimonials" class="mobile-link">Testimonials</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+        <li>
+          <a href="#contact" class="btn btn-accent ripple-btn" style="width: 100%; text-align: center; justify-content: center; margin-top: 2rem; padding: 1.2rem 2.5rem;">
+            <span>Order Now</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+    <!-- 2. Hero Section -->
+    <section id="home" class="hero-section" aria-label="Hero Section">
+      <div class="hero-bg-wrapper">
+        <img src="assets/images/hero_chocolate.png" alt="Handcrafted luxury chocolates and cacao ingredients background" class="hero-bg-img" id="heroBg">
+        <div class="hero-overlay"></div>
+      </div>
+      
+      <!-- Floating chocolate elements -->
+      <div class="floating-elements-container" id="floatingContainer">
+        <!-- Absolute positioned interactive particles -->
+        <div class="floating-particle float-1" data-speed="0.08">
+          <svg viewBox="0 0 50 50" width="40" height="40">
+            <path d="M25 5 L35 15 L25 45 L15 15 Z" fill="#2B1A17" opacity="0.8"/>
+          </svg>
+        </div>
+        <div class="floating-particle float-2" data-speed="0.12">
+          <svg viewBox="0 0 40 40" width="30" height="30">
+            <rect x="5" y="5" width="30" height="30" rx="4" transform="rotate(45 20 20)" fill="#D8B26E" opacity="0.75"/>
+          </svg>
+        </div>
+        <div class="floating-particle float-3" data-speed="0.05">
+          <svg viewBox="0 0 30 30" width="24" height="24">
+            <circle cx="15" cy="15" r="12" fill="#5A3B31" opacity="0.85"/>
+          </svg>
+        </div>
+        <div class="floating-particle float-4" data-speed="0.15">
+          <svg viewBox="0 0 50 50" width="45" height="45">
+            <path d="M 25 5 C 28 5, 31 15, 29 25 C 31 35, 31 45, 25 50 C 19 45, 19 35, 21 25 C 23 15, 22 5, 25 5 Z" fill="#D8B26E" opacity="0.6"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title reveal-fade-up">
+            Handmade Chocolates <br><span class="accent-text-serif">That Speak Your Heart</span>
+          </h1>
+          <p class="hero-subtitle reveal-fade-up">
+            Luxury handcrafted chocolates, greeting card chocolates and bespoke hampers created for every celebration. Delivering sweetness across India.
+          </p>
+          <div class="hero-buttons reveal-fade-up">
+            <a href="#collections" class="btn btn-outline magnetic-btn ripple-btn">
+              <span>Explore Collection</span>
+            </a>
+            <a href="#contact" class="btn btn-accent magnetic-btn ripple-btn">
+              <span>Order Now</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+    </section>
+
+    <!-- 3. Brand Story Section -->
+    <section id="story" class="story-section section-padding" aria-label="Brand Story">
+      <div class="container">
+        <div class="section-header reveal-fade-up">
+          <span class="section-tag">Since 2021</span>
+          <h2 class="section-title">Crafted with Love</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="story-grid">
+          <div class="story-content reveal-left">
+            <h3 class="story-subtitle">Every Chocolate Tells a Story</h3>
+            <p class="story-text">
+              At <strong>Nature's Noir</strong>, we believe chocolate is not just a dessert—it is a language of love, celebration, and emotion. Our recipe begins with the finest sustainably sourced cocoa beans, blended using traditional Belgian-style tempering techniques.
+            </p>
+            <p class="story-text">
+              Every single piece is meticulously hand-poured, hand-decorated, and packed with extreme care by our master artisans. Whether it is an expression of gratitude or a custom milestone hamper, our creations speak the words your heart wants to say.
+            </p>
+            
+            <div class="story-quote">
+              <p class="quote-text">"We blend the darkness of premium cocoa with the warmth of Indian celebrations."</p>
+              <cite class="quote-author">— The Master Chocolatier</cite>
+            </div>
+          </div>
+
+          <div class="story-timeline-wrapper reveal-right">
+            <div class="timeline-container">
+              <div class="timeline-line"></div>
+              
+              <!-- Timeline Item 1 -->
+              <div class="timeline-item">
+                <div class="timeline-bullet"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">Handmade Craftsmanship</span>
+                  <p class="timeline-desc">Pure hands-on artistry. We temper chocolate on cooling marble tables to achieve the perfect glossy shine and crisp snap.</p>
+                </div>
+              </div>
+
+              <!-- Timeline Item 2 -->
+              <div class="timeline-item">
+                <div class="timeline-bullet"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">Premium Ingredients</span>
+                  <p class="timeline-desc">Blended with pure single-origin cacao, real vanilla pods, roasted hazelnuts, and sea salt. 100% natural with zero artificial additives.</p>
+                </div>
+              </div>
+
+              <!-- Timeline Item 3 -->
+              <div class="timeline-item">
+                <div class="timeline-bullet"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">Personalized Gifting</span>
+                  <p class="timeline-desc">Innovative greeting card chocolates and customizable gift boxes designed to speak your heart for every unique moment.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Why Nature's Noir Section -->
+    <section class="why-section section-padding secondary-bg" aria-label="Why Choose Us">
+      <div class="container">
+        <div class="section-header reveal-fade-up">
+          <span class="section-tag">Our Promise</span>
+          <h2 class="section-title">Why Nature's Noir</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="features-grid">
+          <!-- Card 1 -->
+          <div class="feature-card reveal-fade-up">
+            <div class="feature-icon-wrapper">
+              <!-- Hand icon SVG -->
+              <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="1.5" fill="none" class="feature-icon">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="M9 11l2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">100% Handmade</h3>
+            <p class="feature-desc">Meticulously crafted in micro-batches under high-quality supervision to ensure ultimate taste perfection.</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="feature-card reveal-fade-up">
+            <div class="feature-icon-wrapper">
+              <!-- Cocoa/Star icon SVG -->
+              <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="1.5" fill="none" class="feature-icon">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Belgian-style Experience</h3>
+            <p class="feature-desc">Engineered with rich cocoa solids and traditional processes to deliver a silkier, premium melting experience.</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="feature-card reveal-fade-up">
+            <div class="feature-icon-wrapper">
+              <!-- Heart icon SVG -->
+              <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="1.5" fill="none" class="feature-icon">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Personalized Gifting</h3>
+            <p class="feature-desc">Customize card chocolates, custom messaging boxes, and letters of appreciation directly on chocolate bars.</p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="feature-card reveal-fade-up">
+            <div class="feature-icon-wrapper">
+              <!-- Package/Box icon SVG -->
+              <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="1.5" fill="none" class="feature-icon">
+                <polyline points="21 16 12 21 3 16 3 8 12 3 21 8 21 16"/>
+                <polyline points="3 8 12 13 21 8"/>
+                <line x1="12" y1="13" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Elegant Packaging</h3>
+            <p class="feature-desc">Stunning hardboards, gold foil lettering, and silk dividers. Unboxing designed to elicit premium luxury excitement.</p>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="feature-card reveal-fade-up">
+            <div class="feature-icon-wrapper">
+              <!-- Hamper/Gift icon SVG -->
+              <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="1.5" fill="none" class="feature-icon">
+                <polyline points="20 12 20 22 4 22 4 12"/>
+                <rect x="2" y="7" width="20" height="5"/>
+                <line x1="12" y1="22" x2="12" y2="7"/>
+                <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/>
+                <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Bespoke Hampers</h3>
+            <p class="feature-desc">Curated arrangements of truffles, chocolate bars, card chocolates, and nuts to fit any customized occasion budget.</p>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="feature-card reveal-fade-up">
+            <div class="feature-icon-wrapper">
+              <!-- Map Pin / Truck icon SVG -->
+              <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="1.5" fill="none" class="feature-icon">
+                <rect x="1" y="3" width="15" height="13"/>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                <circle cx="5.5" cy="18.5" r="2.5"/>
+                <circle cx="18.5" cy="18.5" r="2.5"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Pan India Delivery</h3>
+            <p class="feature-desc">Carefully packaged in thermal insulations with dry gel packs to prevent melting. Delivered to your doorstep anywhere in India.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Signature Collections Section -->
+    <section id="collections" class="collections-section section-padding" aria-label="Collections">
+      <div class="container">
+        <div class="section-header reveal-fade-up">
+          <span class="section-tag">Curated Selections</span>
+          <h2 class="section-title">Signature Collections</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="collections-grid">
+          <!-- Collection 1: Truffles -->
+          <div class="collection-card reveal-fade-up" data-tilt>
+            <div class="collection-img-wrapper">
+              <img src="assets/images/truffles.png" alt="Signature Truffles" class="collection-img">
+              <span class="card-badge">Bestseller</span>
+            </div>
+            <div class="collection-info">
+              <h3 class="collection-name">Signature Truffles</h3>
+              <p class="collection-desc">Hand-rolled rich dark chocolate spheres dusted in pure cocoa powder, shredded coconut, and dynamic gold flakes.</p>
+              <div class="collection-meta">
+                <span class="collection-purpose">Perfect for: Personal Indulgence & Romance</span>
+              </div>
+              <a href="#contact" class="btn btn-card-arrow magnetic-btn ripple-btn">
+                <span>Inquire Collection</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" class="arrow-svg"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Collection 2: Greeting Card Chocolates -->
+          <div class="collection-card reveal-fade-up" data-tilt>
+            <div class="collection-img-wrapper">
+              <img src="assets/images/card_chocolates.png" alt="Greeting Card Chocolates" class="collection-img">
+              <span class="card-badge">Bespoke</span>
+            </div>
+            <div class="collection-info">
+              <h3 class="collection-name">Greeting Card Chocolates</h3>
+              <p class="collection-desc">Large chocolate bars custom inscribed with edible lettering. A sweet message and treat all in one elegant envelope.</p>
+              <div class="collection-meta">
+                <span class="collection-purpose">Perfect for: Birthdays, Thank You, Anniversaries</span>
+              </div>
+              <a href="#contact" class="btn btn-card-arrow magnetic-btn ripple-btn">
+                <span>Inquire Collection</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" class="arrow-svg"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Collection 3: Luxury Gift Boxes -->
+          <div class="collection-card reveal-fade-up" data-tilt>
+            <div class="collection-img-wrapper">
+              <img src="assets/images/gift_boxes.png" alt="Luxury Gift Boxes" class="collection-img">
+              <span class="card-badge">Signature</span>
+            </div>
+            <div class="collection-info">
+              <h3 class="collection-name">Luxury Gift Boxes</h3>
+              <p class="collection-desc">Hardboard matte boxes with metallic gold foil emblems containing a structured grid of assorted pralines, truffles, and bars.</p>
+              <div class="collection-meta">
+                <span class="collection-purpose">Perfect for: Festivals, Corporate Milestones</span>
+              </div>
+              <a href="#contact" class="btn btn-card-arrow magnetic-btn ripple-btn">
+                <span>Inquire Collection</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" class="arrow-svg"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Collection 4: Celebration Hampers -->
+          <div class="collection-card reveal-fade-up" data-tilt>
+            <div class="collection-img-wrapper">
+              <img src="assets/images/hampers.png" alt="Bespoke Celebration Hampers" class="collection-img">
+              <span class="card-badge">Bespoke</span>
+            </div>
+            <div class="collection-info">
+              <h3 class="collection-name">Celebration Hampers</h3>
+              <p class="collection-desc">Large baskets and gift sets loaded with gourmet chocolate bars, jars of cacao, customized card chocolates, and nuts.</p>
+              <div class="collection-meta">
+                <span class="collection-purpose">Perfect for: Grand Celebrations & Gifting</span>
+              </div>
+              <a href="#contact" class="btn btn-card-arrow magnetic-btn ripple-btn">
+                <span>Inquire Collection</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" class="arrow-svg"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Collection 5: Wedding Favours -->
+          <div class="collection-card reveal-fade-up" data-tilt>
+            <div class="collection-img-wrapper">
+              <img src="assets/images/wedding_favours.png" alt="Wedding Favours" class="collection-img">
+              <span class="card-badge">Wedding Especial</span>
+            </div>
+            <div class="collection-info">
+              <h3 class="collection-name">Wedding Favours</h3>
+              <p class="collection-desc">Delicately designed, custom-labeled individual favor boxes that match your wedding theme, holding fine artisanal assortments.</p>
+              <div class="collection-meta">
+                <span class="collection-purpose">Perfect for: Marriage Handouts & Invites</span>
+              </div>
+              <a href="#contact" class="btn btn-card-arrow magnetic-btn ripple-btn">
+                <span>Inquire Collection</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" class="arrow-svg"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Collection 6: Corporate Gifts -->
+          <div class="collection-card reveal-fade-up" data-tilt>
+            <div class="collection-img-wrapper">
+              <img src="assets/images/corporate_gifts.png" alt="Corporate Gifts" class="collection-img">
+              <span class="card-badge">Executive</span>
+            </div>
+            <div class="collection-info">
+              <h3 class="collection-name">Corporate Gifts</h3>
+              <p class="collection-desc">Clean, corporate luxury boxes in leather finish with debossed logos, designed to leave an outstanding impression on clients.</p>
+              <div class="collection-meta">
+                <span class="collection-purpose">Perfect for: Employee Rewards, Client Partnerships</span>
+              </div>
+              <a href="#contact" class="btn btn-card-arrow magnetic-btn ripple-btn">
+                <span>Inquire Collection</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" class="arrow-svg"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Celebration Section -->
+    <section class="celebration-section section-padding secondary-bg" aria-label="Celebrations">
+      <div class="container">
+        <div class="section-header reveal-fade-up">
+          <span class="section-tag">Made for You</span>
+          <h2 class="section-title">Made for Every Celebration</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="celebration-grid">
+          <!-- Item 1: Birthdays -->
+          <div class="celebration-card reveal-fade-up">
+            <div class="celebration-overlay-bg"></div>
+            <div class="celebration-content">
+              <h3 class="celebration-title">Birthdays</h3>
+              <p class="celebration-text">Inscribed age bars, greeting chocolates, and gourmet box setups to mark another year of sweetness.</p>
+            </div>
+          </div>
+
+          <!-- Item 2: Anniversaries -->
+          <div class="celebration-card reveal-fade-up">
+            <div class="celebration-overlay-bg"></div>
+            <div class="celebration-content">
+              <h3 class="celebration-title">Anniversaries</h3>
+              <p class="celebration-text">Elegant truffles and champagne pairings designed to celebrate commitment, milestones, and timeless love.</p>
+            </div>
+          </div>
+
+          <!-- Item 3: Weddings -->
+          <div class="celebration-card reveal-fade-up">
+            <div class="celebration-overlay-bg"></div>
+            <div class="celebration-content">
+              <h3 class="celebration-title">Weddings</h3>
+              <p class="celebration-text">Custom favor boxes, bridal suite platters, and luxury thank-you hampers custom color-matched to your theme.</p>
+            </div>
+          </div>
+
+          <!-- Item 4: Festivals -->
+          <div class="celebration-card reveal-fade-up">
+            <div class="celebration-overlay-bg"></div>
+            <div class="celebration-content">
+              <h3 class="celebration-title">Festivals</h3>
+              <p class="celebration-text">Diwali, Rakhi, and Christmas bespoke chocolate hampers to send warmth and joy across families in India.</p>
+            </div>
+          </div>
+
+          <!-- Item 5: Corporate Gifts -->
+          <div class="celebration-card reveal-fade-up">
+            <div class="celebration-overlay-bg"></div>
+            <div class="celebration-content">
+              <h3 class="celebration-title">Corporate Gifts</h3>
+              <p class="celebration-text">Branded boxes, gourmet hampers, and elegant chocolate arrays tailored for key partners and corporate clients.</p>
+            </div>
+          </div>
+
+          <!-- Item 6: Baby Showers -->
+          <div class="celebration-card reveal-fade-up">
+            <div class="celebration-overlay-bg"></div>
+            <div class="celebration-content">
+              <h3 class="celebration-title">Baby Showers</h3>
+              <p class="celebration-text">Cute custom favor boxes, pastel ribbon chocolates, and curated gift boxes for expecting mothers and guests.</p>
+            </div>
+          </div>
+
+          <!-- Item 7: Thank You Gifts -->
+          <div class="celebration-card reveal-fade-up">
+            <div class="celebration-overlay-bg"></div>
+            <div class="celebration-content">
+              <h3 class="celebration-title">Thank You Gifts</h3>
+              <p class="celebration-text">Greeting card chocolate bars that say "Thank You" with elegance, making gratitude sweet and unforgettable.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Premium Gift Hampers (Horizontal Showcase) -->
+    <section id="hampers" class="hampers-horizontal-section section-padding" aria-label="Premium Gift Hampers">
+      <div class="container">
+        <div class="section-header reveal-fade-up">
+          <span class="section-tag">Bespoke Arrangements</span>
+          <h2 class="section-title">Premium Gift Hampers</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="hampers-horizontal-scroll reveal-fade-up">
+          <!-- Hamper Card 1 -->
+          <div class="hamper-scroll-card">
+            <div class="hamper-img-container">
+              <img src="assets/images/hampers.png" alt="Grand Noir Hamper" class="hamper-scroll-img">
+              <span class="hamper-ribbon-label">Premium Choice</span>
+            </div>
+            <div class="hamper-scroll-info">
+              <h3 class="hamper-scroll-title">Grand Noir Hamper</h3>
+              <p class="hamper-scroll-desc">A premium wicker basket overflowing with truffles, roasted almond bars, single-origin dark chocolates, and cocoa jars.</p>
+              <div class="hamper-scroll-actions">
+                <span class="hamper-price">₹4,499 onwards</span>
+                <a href="#contact" class="btn btn-accent magnetic-btn ripple-btn"><span>Book Hamper</span></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hamper Card 2 -->
+          <div class="hamper-scroll-card">
+            <div class="hamper-img-container">
+              <img src="assets/images/gift_boxes.png" alt="Classic Gold Assortment" class="hamper-scroll-img">
+              <span class="hamper-ribbon-label">Festival Special</span>
+            </div>
+            <div class="hamper-scroll-info">
+              <h3 class="hamper-scroll-title">Classic Gold Box</h3>
+              <p class="hamper-scroll-desc">A gold-embossed matte box featuring 24 handcrafted pralines, greeting card bar, and roasted cocoa nib jars.</p>
+              <div class="hamper-scroll-actions">
+                <span class="hamper-price">₹2,199 onwards</span>
+                <a href="#contact" class="btn btn-accent magnetic-btn ripple-btn"><span>Book Hamper</span></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hamper Card 3 -->
+          <div class="hamper-scroll-card">
+            <div class="hamper-img-container">
+              <img src="assets/images/corporate_gifts.png" alt="Royal Velvet Collection" class="hamper-scroll-img">
+              <span class="hamper-ribbon-label">Bespoke</span>
+            </div>
+            <div class="hamper-scroll-info">
+              <h3 class="hamper-scroll-title">Royal Leatherette Box</h3>
+              <p class="hamper-scroll-desc">A custom-sized dark leatherette case fitted with a premium selection of milk, dark, and hazelnut infused chocolate truffles.</p>
+              <div class="hamper-scroll-actions">
+                <span class="hamper-price">₹3,499 onwards</span>
+                <a href="#contact" class="btn btn-accent magnetic-btn ripple-btn"><span>Book Hamper</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Customer Love Section (Testimonial Slider) -->
+    <section id="testimonials" class="testimonials-section section-padding secondary-bg" aria-label="Customer Reviews">
+      <div class="container">
+        <div class="section-header reveal-fade-up">
+          <span class="section-tag">Kind Words</span>
+          <h2 class="section-title">Customer Love</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="testimonials-slider-wrapper reveal-fade-up">
+          <div class="testimonials-slider" id="testimonialSlider">
+            <!-- Slide 1 -->
+            <div class="testimonial-slide active">
+              <div class="testimonial-glass-card">
+                <div class="quote-icon">“</div>
+                <p class="testimonial-quote">
+                  "The greeting card chocolates are an absolute stroke of genius. I sent a custom message bar to my parents for their anniversary, and they were moved to tears—by the beauty of the design and the delicious taste of the dark chocolate. Simply outstanding!"
+                </p>
+                <div class="testimonial-user">
+                  <div class="user-avatar-initials">AS</div>
+                  <div class="user-info">
+                    <h4 class="user-name">Anjali Sharma</h4>
+                    <span class="user-subtitle">Verified Buyer, Mumbai</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-glass-card">
+                <div class="quote-icon">“</div>
+                <p class="testimonial-quote">
+                  "We ordered 200 custom wedding favor chocolate boxes from Nature's Noir. The team was extremely patient with our design requests, matching our invitation cards perfectly. Our guests couldn't stop raving about the hazelnut pralines. Highly recommended!"
+                </p>
+                <div class="testimonial-user">
+                  <div class="user-avatar-initials">RD</div>
+                  <div class="user-info">
+                    <h4 class="user-name">Rahul Dev</h4>
+                    <span class="user-subtitle">Groom, New Delhi</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-glass-card">
+                <div class="quote-icon">“</div>
+                <p class="testimonial-quote">
+                  "For our corporate gifting program, we wanted something that felt bespoke and high-end. Nature's Noir delivered stunning leather-bound chocolate boxes with our embossed company logo. The dark chocolate is rich, smooth, and easily rivals top Belgian brands."
+                </p>
+                <div class="testimonial-user">
+                  <div class="user-avatar-initials">MK</div>
+                  <div class="user-info">
+                    <h4 class="user-name">Meera Kapoor</h4>
+                    <span class="user-subtitle">HR Director, Bangalore</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slider Controls -->
+          <div class="slider-dots" id="sliderDots">
+            <button class="slider-dot active" data-slide="0" aria-label="Go to Slide 1"></button>
+            <button class="slider-dot" data-slide="1" aria-label="Go to Slide 2"></button>
+            <button class="slider-dot" data-slide="2" aria-label="Go to Slide 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Brand Statistics Section -->
+    <section class="stats-section section-padding" aria-label="Statistics">
+      <div class="container stats-grid" id="statsContainer">
+        <!-- Stat Item 1 -->
+        <div class="stat-item reveal-fade-up">
+          <span class="stat-number" data-target="15000">0</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+
+        <!-- Stat Item 2 -->
+        <div class="stat-item reveal-fade-up">
+          <span class="stat-number" data-target="35000">0</span>
+          <span class="stat-label">Chocolate Boxes Delivered</span>
+        </div>
+
+        <!-- Stat Item 3 -->
+        <div class="stat-item reveal-fade-up">
+          <span class="stat-number" data-target="5800">0</span>
+          <span class="stat-label">Custom Hampers</span>
+        </div>
+
+        <!-- Stat Item 4 -->
+        <div class="stat-item reveal-fade-up">
+          <span class="stat-number" data-target="120">0</span>
+          <span class="stat-label">Cities Served</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Instagram Gallery -->
+    <section class="instagram-section section-padding secondary-bg" aria-label="Instagram Gallery">
+      <div class="container">
+        <div class="section-header reveal-fade-up">
+          <span class="section-tag">Social Moodboard</span>
+          <h2 class="section-title">Moments of Indulgence</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="insta-masonry reveal-fade-up">
+          <!-- Item 1 -->
+          <div class="insta-item">
+            <img src="assets/images/insta_crafting.png" alt="pouring chocolate" class="insta-img">
+            <div class="insta-overlay">
+              <span class="insta-icon">♥</span>
+              <span class="insta-caption">Handcrafting elegance daily. Pouring passion into chocolate. #Artisanal</span>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="insta-item">
+            <img src="assets/images/truffles.png" alt="chocolate truffles" class="insta-img">
+            <div class="insta-overlay">
+              <span class="insta-icon">♥</span>
+              <span class="insta-caption">A dusting of pure gold. Signature truffles ready for boxing. #NaturesNoir</span>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="insta-item">
+            <img src="assets/images/insta_ingredients.png" alt="cacao pod split" class="insta-img">
+            <div class="insta-overlay">
+              <span class="insta-icon">♥</span>
+              <span class="insta-caption">Back to the roots. Fine single-origin cocoa pods from select farms. #DarkByNature</span>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="insta-item">
+            <img src="assets/images/card_chocolates.png" alt="greeting card chocolates" class="insta-img">
+            <div class="insta-overlay">
+              <span class="insta-icon">♥</span>
+              <span class="insta-caption">A letter of sweet appreciation. Greeting card chocolates. #GiftSweetness</span>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="insta-item">
+            <img src="assets/images/gift_boxes.png" alt="chocolate box" class="insta-img">
+            <div class="insta-overlay">
+              <span class="insta-icon">♥</span>
+              <span class="insta-caption">Unboxing premium happiness. Curated grids of handmade chocolates. #LuxuryGifting</span>
+            </div>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="insta-item">
+            <img src="assets/images/hampers.png" alt="bespoke chocolate hamper" class="insta-img">
+            <div class="insta-overlay">
+              <span class="insta-icon">♥</span>
+              <span class="insta-caption">Bespoke hamper setups made with love for special milestones. #HampersIndia</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="insta-btn-container reveal-fade-up">
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="btn btn-outline magnetic-btn ripple-btn">
+            <span>Follow Us @NaturesNoir</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Sweet Moments CTA -->
+    <section class="cta-full-section" aria-label="Call to Action">
+      <div class="cta-overlay-pattern"></div>
+      <div class="container cta-container">
+        <h2 class="cta-title reveal-fade-up">Send Sweetness That <br><span class="accent-text-serif">Speaks From The Heart</span></h2>
+        <p class="cta-subtitle reveal-fade-up">Whether it is custom branding for corporate rewards, custom wedding handouts, or a heartfelt message to a loved one, let our chocolates speak your heart.</p>
+        <div class="cta-buttons reveal-fade-up">
+          <a href="#collections" class="btn btn-accent magnetic-btn ripple-btn">
+            <span>Shop Collection</span>
+          </a>
+          <a href="#contact" class="btn btn-outline magnetic-btn ripple-btn">
+            <span>Contact Us</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Contact Section -->
+    <section id="contact" class="contact-section section-padding" aria-label="Contact Us">
+      <div class="container">
+        <div class="section-header reveal-fade-up">
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-title">Speak Your Heart</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Card Info -->
+          <div class="contact-card-info reveal-left">
+            <h3 class="contact-info-title">Let's Customize Your Gifting</h3>
+            <p class="contact-info-text">
+              We specialize in custom creations for weddings, corporations, and personal celebrations. Tell us your needs and our designers will help create a bespoke package for you.
+            </p>
+            
+            <div class="contact-info-links">
+              <!-- Item 1: WhatsApp -->
+              <a href="https://wa.me/919999999999" target="_blank" rel="noopener" class="contact-info-item magnetic-btn">
+                <div class="info-icon-wrapper">
+                  <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                </div>
+                <div class="info-details">
+                  <span class="info-label">WhatsApp Gifting Specialist</span>
+                  <span class="info-value">+91 99999 99999</span>
+                </div>
+              </a>
+
+              <!-- Item 2: Phone -->
+              <a href="tel:+919999999999" class="contact-info-item magnetic-btn">
+                <div class="info-icon-wrapper">
+                  <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div class="info-details">
+                  <span class="info-label">Call Concierge Service</span>
+                  <span class="info-value">+91 99999 99999</span>
+                </div>
+              </a>
+
+              <!-- Item 3: Email -->
+              <a href="mailto:love@naturesnoir.com" class="contact-info-item magnetic-btn">
+                <div class="info-icon-wrapper">
+                  <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div class="info-details">
+                  <span class="info-label">Bespoke Inquiry Email</span>
+                  <span class="info-value">love@naturesnoir.com</span>
+                </div>
+              </a>
+
+              <!-- Item 4: Instagram -->
+              <a href="https://instagram.com" target="_blank" rel="noopener" class="contact-info-item magnetic-btn">
+                <div class="info-icon-wrapper">
+                  <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                  </svg>
+                </div>
+                <div class="info-details">
+                  <span class="info-label">Direct Message</span>
+                  <span class="info-value">@NaturesNoir</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Delivery Badge -->
+            <div class="delivery-badge-wrapper">
+              <div class="delivery-badge">
+                <span class="badge-icon">✈</span>
+                <span class="badge-text">Delivering Gourmet Sweetness Pan India</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Card -->
+          <div class="contact-form-card reveal-right">
+            <h3 class="form-title">Send Gifting Request</h3>
+            <form id="contactForm" class="contact-form" autocomplete="on">
+              <div class="form-group">
+                <label for="userName" class="form-label">Full Name</label>
+                <input type="text" id="userName" name="name" class="form-input" placeholder="Your name" required autocomplete="name">
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="userEmail" class="form-label">Email Address</label>
+                  <input type="email" id="userEmail" name="email" class="form-input" placeholder="Your email address" required autocomplete="email">
+                </div>
+                <div class="form-group">
+                  <label for="userPhone" class="form-label">Phone Number</label>
+                  <input type="tel" id="userPhone" name="phone" class="form-input" placeholder="Your phone number" required autocomplete="tel">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="giftingCategory" class="form-label">Gifting Category</label>
+                <select id="giftingCategory" name="category" class="form-input select-input" required>
+                  <option value="" disabled selected>Select a category</option>
+                  <option value="personal">Personal Celebrations & Bdays</option>
+                  <option value="wedding">Wedding Favours & Invite Hampers</option>
+                  <option value="corporate">Corporate Gifting & Partnership Sets</option>
+                  <option value="custom">Bespoke Gourmet Arrangements</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="userMessage" class="form-label">Describe Your Request</label>
+                <textarea id="userMessage" name="message" class="form-textarea" rows="4" placeholder="Tell us about the celebration, quantity, or specific customizations needed..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-accent btn-submit ripple-btn magnetic-btn">
+                <span>Submit Inquiry</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" class="submit-arrow"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 13. Footer -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <!-- Footer Brand -->
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo-link" aria-label="Nature's Noir Home">
+          <img src="assets/images/logo.jpg" alt="Nature's Noir Gold Logo" class="footer-logo">
+        </a>
+        <p class="footer-description">
+          Luxury handmade chocolates, custom card chocolates, and bespoke hampers created with premium ingredients to speak your heart. Delivering happiness all over India.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-links-col">
+        <h4 class="footer-col-title">Quick Links</h4>
+        <ul class="footer-links-list">
+          <li><a href="#home" class="footer-link">Home</a></li>
+          <li><a href="#story" class="footer-link">Our Story</a></li>
+          <li><a href="#collections" class="footer-link">Collections</a></li>
+          <li><a href="#hampers" class="footer-link">Gift Hampers</a></li>
+          <li><a href="#testimonials" class="footer-link">Testimonials</a></li>
+          <li><a href="#contact" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Collections Links -->
+      <div class="footer-links-col">
+        <h4 class="footer-col-title">Collections</h4>
+        <ul class="footer-links-list">
+          <li><a href="#collections" class="footer-link">Signature Truffles</a></li>
+          <li><a href="#collections" class="footer-link">Greeting Card Chocolates</a></li>
+          <li><a href="#collections" class="footer-link">Luxury Gift Boxes</a></li>
+          <li><a href="#collections" class="footer-link">Celebration Hampers</a></li>
+          <li><a href="#collections" class="footer-link">Wedding Favours</a></li>
+          <li><a href="#collections" class="footer-link">Corporate Gifts</a></li>
+        </ul>
+      </div>
+
+      <!-- Socials / Connect -->
+      <div class="footer-links-col">
+        <h4 class="footer-col-title">Connect</h4>
+        <p class="footer-connect-text">Stay updated with our latest collections and sweet moments.</p>
+        <div class="footer-social-icons">
+          <!-- WhatsApp Icon -->
+          <a href="https://wa.me/919999999999" target="_blank" rel="noopener" class="social-icon-btn" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+          </a>
+          <!-- Instagram Icon -->
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <!-- Facebook Icon -->
+          <a href="https://facebook.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Copyright -->
+    <div class="container footer-bottom">
+      <p class="copyright-text">&copy; 2026 Nature's Noir. All rights reserved. Made with love for premium celebrations across India.</p>
+    </div>
+
+    <!-- Back To Top Button -->
+    <button class="back-to-top" id="backToTopBtn" aria-label="Back to Top">
+      <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none">
+        <line x1="12" y1="19" x2="12" y2="5"></line>
+        <polyline points="5 12 12 5 19 12"></polyline>
+      </svg>
+    </button>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
